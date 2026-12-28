@@ -62,7 +62,7 @@ export const projects: project[] = [
         siteText: null,
         siteLink: null,
         img: null,
-        desc: 'A research-oriented Edge AI pipeline exploring real-time custom object detection and deployment on resource-constrained embedded systems. This project explores the work I did during my internship at Prince Sultan University and the source code and resources are available in the above repo.',
+        desc: 'A research-oriented Edge AI pipeline exploring real-time custom object detection and deployment on resource-constrained embedded systems. This project explores the work I did during my internship at Prince Sattam bin Abdulaziz University and the source code and resources are available in the above repo.',
         techStack: [
             'Python',
             'Computer Vision',
